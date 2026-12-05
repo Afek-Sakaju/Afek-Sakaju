@@ -7,7 +7,7 @@
 
 ### 🀄️ Visit my online card & puzzle games website [AF-Games](https://af-games.win/) 
 
-### 🌷 Not every perfume is health for you. [Fragrance Core](https://www.fragrance-core.com/) 
+### 🌷 Not every perfume is healthy for you. [Fragrance Core](https://www.fragrance-core.com/) 
 
 ---
 
